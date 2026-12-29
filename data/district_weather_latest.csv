@@ -1,238 +1,238 @@
 timestamp,state,district,temperature,humidity,pressure,wind_speed,cloudiness,weather,description
-2026-12-28 21:37:11.240770,Telangana,Adilabad,21.3,65,1015,1.09,25,Clouds,scattered clouds
-2026-12-28 21:37:12.293335,Telangana,Bhadradri Kothagudem,19.58,93,1015,0.56,5,Clear,clear sky
-2026-12-28 21:37:13.344220,Telangana,Hyderabad,19.73,88,1016,2.57,40,Mist,mist
-2026-12-28 21:37:14.414135,Telangana,Jagtial,20.05,69,1015,1.0,52,Clouds,broken clouds
-2026-12-28 21:37:15.462668,Telangana,Jayashankar Bhupalapally,19.62,63,1015,1.53,83,Clouds,broken clouds
-2026-12-28 21:37:16.516101,Telangana,Karimnagar,19.92,64,1015,1.89,100,Clouds,overcast clouds
-2026-12-28 21:37:17.570082,Telangana,Khammam,20.08,94,1015,1.81,6,Clear,clear sky
-2026-12-28 21:37:18.631288,Telangana,Mahabubnagar,18.62,79,1015,2.5,0,Clear,clear sky
-2026-12-28 21:37:19.693728,Telangana,Medak,19.29,66,1015,2.6,0,Clear,clear sky
-2026-12-28 21:37:20.747967,Telangana,Nalgonda,19.56,93,1015,1.67,3,Clear,clear sky
-2026-12-28 21:37:21.800286,Telangana,Nizamabad,19.73,66,1015,1.68,37,Clouds,scattered clouds
-2026-12-28 21:37:22.848475,Telangana,Rangareddy,19.04,88,1016,2.57,40,Mist,mist
-2026-12-28 21:37:23.896781,Telangana,Sangareddy,19.98,75,1015,3.13,1,Clear,clear sky
-2026-12-28 21:37:24.945589,Telangana,Siddipet,18.63,69,1015,3.41,65,Clouds,broken clouds
-2026-12-28 21:37:25.990679,Telangana,Suryapet,19.74,94,1015,1.78,2,Clear,clear sky
-2026-12-28 21:37:27.040646,Telangana,Vikarabad,18.88,79,1015,3.24,0,Clear,clear sky
-2026-12-28 21:37:28.095614,Telangana,Warangal,18.85,84,1015,2.78,44,Clouds,scattered clouds
-2026-12-28 21:37:29.147682,Telangana,Yadadri Bhuvanagiri,20.07,88,1015,1.54,2,Clear,clear sky
-2026-12-28 21:37:30.199697,Andhra Pradesh,Anantapur,21.03,85,1014,2.18,0,Clear,clear sky
-2026-12-28 21:37:31.247234,Andhra Pradesh,Anakapalli,23.97,92,1015,1.42,59,Clouds,broken clouds
-2026-12-28 21:37:32.305525,Andhra Pradesh,Bapatla,23.61,94,1014,2.61,0,Clear,clear sky
-2026-12-28 21:37:33.352592,Andhra Pradesh,Chittoor,19.96,95,1014,0.8,0,Clear,clear sky
-2026-12-28 21:37:34.404943,Andhra Pradesh,East Godavari,21.18,89,1014,2.46,0,Clear,clear sky
-2026-12-28 21:37:35.453823,Andhra Pradesh,Eluru,21.32,95,1014,2.15,0,Clear,clear sky
-2026-12-28 21:37:36.509661,Andhra Pradesh,Guntur,23.12,96,1014,1.68,11,Clouds,few clouds
-2026-12-28 21:37:37.566223,Andhra Pradesh,Kakinada,22.28,89,1014,2.12,1,Clear,clear sky
-2026-12-28 21:37:38.612984,Andhra Pradesh,Krishna,23.57,92,1014,3.21,3,Clear,clear sky
-2026-12-28 21:37:39.663037,Andhra Pradesh,Kurnool,20.77,82,1014,2.76,0,Clear,clear sky
-2026-12-28 21:37:40.712981,Andhra Pradesh,Nandyal,19.54,91,1014,1.24,0,Clear,clear sky
-2026-12-28 21:37:41.759062,Andhra Pradesh,Nellore,23.03,94,1013,1.4,14,Clouds,few clouds
-2026-12-28 21:37:42.802754,Andhra Pradesh,NTR,22.82,95,1014,1.63,5,Clear,clear sky
-2026-12-28 21:37:43.849229,Andhra Pradesh,Prakasam,23.01,93,1014,2.17,14,Clouds,few clouds
-2026-12-28 21:37:44.899236,Andhra Pradesh,Srikakulam,22.09,89,1015,2.3,60,Clouds,broken clouds
-2026-12-28 21:37:45.956124,Andhra Pradesh,Sri Sathya Sai,19.96,87,1014,1.51,0,Clear,clear sky
-2026-12-28 21:37:47.011451,Andhra Pradesh,Tirupati,21.02,95,1014,1.14,20,Clouds,few clouds
-2026-12-28 21:37:48.068449,Andhra Pradesh,Visakhapatnam,23.78,94,1015,1.03,75,Mist,mist
-2026-12-28 21:37:49.117507,Andhra Pradesh,Vizianagaram,22.36,91,1015,1.46,75,Clouds,broken clouds
-2026-12-28 21:37:50.177139,Andhra Pradesh,West Godavari,21.06,98,1014,2.08,2,Clear,clear sky
-2026-12-28 21:37:51.227666,Andhra Pradesh,YSR Kadapa,20.53,95,1014,1.93,1,Clear,clear sky
-2026-12-28 21:37:52.279264,West Bengal,Alipurduar,15.77,76,1017,1.27,9,Clear,clear sky
-2026-12-28 21:37:53.321330,West Bengal,Bankura,19.19,57,1016,0.16,31,Clouds,scattered clouds
-2026-12-28 21:37:54.377604,West Bengal,Birbhum,18.61,57,1016,1.2,43,Clouds,scattered clouds
-2026-12-28 21:37:55.433039,West Bengal,Cooch Behar,16.53,77,1017,1.67,3,Clear,clear sky
-2026-12-28 21:37:56.498009,West Bengal,Darjeeling,7.06,70,1019,2.05,10,Clear,clear sky
-2026-12-28 21:37:57.546104,West Bengal,Dakshin Dinajpur,17.96,71,1016,0.98,32,Clouds,scattered clouds
-2026-12-28 21:37:58.601656,West Bengal,Hooghly,18.88,92,1016,0.73,64,Clouds,broken clouds
-2026-12-28 21:37:59.648741,West Bengal,Howrah,19.01,94,1016,0.0,40,Fog,fog
-2026-12-28 21:38:00.720387,West Bengal,Jalpaiguri,15.74,81,1017,1.19,3,Clear,clear sky
-2026-12-28 21:38:01.776340,West Bengal,Jhargram,18.84,69,1016,1.12,3,Clear,clear sky
-2026-12-28 21:38:02.831995,West Bengal,Kalimpong,13.61,74,1018,2.24,18,Clouds,few clouds
-2026-12-28 21:38:03.874364,West Bengal,Kolkata,18.96,94,1016,0.0,40,Fog,fog
-2026-12-28 21:38:04.930137,West Bengal,Malda,17.56,64,1016,1.31,20,Clouds,few clouds
-2026-12-28 21:38:05.979674,West Bengal,Murshidabad,19.25,59,1016,1.6,46,Clouds,scattered clouds
-2026-12-28 21:38:07.030106,West Bengal,Nadia,18.84,66,1016,0.97,55,Clouds,broken clouds
-2026-12-28 21:38:08.086696,West Bengal,North 24 Parganas,18.95,94,1016,0.0,40,Fog,fog
-2026-12-28 21:38:09.140875,West Bengal,Paschim Bardhaman,18.97,55,1016,1.28,53,Clouds,broken clouds
-2026-12-28 21:38:10.194611,West Bengal,Paschim Medinipur,19.19,68,1016,1.17,28,Clouds,scattered clouds
-2026-12-28 21:38:11.257954,West Bengal,Purba Bardhaman,19.06,64,1016,0.91,79,Clouds,broken clouds
-2026-12-28 21:38:12.314724,West Bengal,Purba Medinipur,19.48,71,1016,0.44,57,Clouds,broken clouds
-2026-12-28 21:38:13.372094,West Bengal,Purulia,18.73,58,1017,1.18,50,Clouds,scattered clouds
-2026-12-28 21:38:14.424818,West Bengal,South 24 Parganas,19.57,72,1016,0.92,80,Clouds,broken clouds
-2026-12-28 21:38:15.473723,Delhi,Central Delhi,13.99,77,1019,4.63,75,Mist,mist
-2026-12-28 21:38:16.522821,Delhi,East Delhi,14.06,77,1019,4.63,75,Mist,mist
-2026-12-28 21:38:17.561989,Delhi,New Delhi,13.99,77,1019,3.6,75,Mist,mist
-2026-12-28 21:38:18.609974,Delhi,North Delhi,13.06,71,1019,4.63,20,Haze,haze
-2026-12-28 21:38:19.661802,Delhi,North East Delhi,14.05,77,1019,1.54,75,Mist,mist
-2026-12-28 21:38:20.713875,Delhi,North West Delhi,13.1,71,1019,4.63,20,Haze,haze
-2026-12-28 21:38:21.767837,Delhi,Shahdara,14.03,77,1019,1.54,75,Mist,mist
-2026-12-28 21:38:22.813545,Delhi,South Delhi,13.88,77,1019,4.63,75,Mist,mist
-2026-12-28 21:38:23.864338,Delhi,South East Delhi,13.9,77,1019,4.63,75,Mist,mist
-2026-12-28 21:38:24.910638,Delhi,South West Delhi,13.1,71,1019,4.63,20,Haze,haze
-2026-12-28 21:38:25.971043,Delhi,West Delhi,13.08,71,1019,4.63,20,Haze,haze
-2026-12-28 21:38:27.026994,Jammu and Kashmir,Anantnag,-2.94,93,1028,1.16,83,Snow,light snow
-2026-12-28 21:38:28.090251,Jammu and Kashmir,Bandipora,-2.89,84,1029,3.5,33,Clouds,scattered clouds
-2026-12-28 21:38:29.137278,Jammu and Kashmir,Baramulla,-3.58,86,1029,2.1,26,Clouds,scattered clouds
-2026-12-28 21:38:30.187745,Jammu and Kashmir,Budgam,-2.48,91,1028,1.64,43,Clouds,scattered clouds
-2026-12-28 21:38:31.242357,Jammu and Kashmir,Doda,4.79,96,1021,2.06,90,Clouds,overcast clouds
-2026-12-28 21:38:32.291288,Jammu and Kashmir,Ganderbal,-2.28,87,1027,2.37,68,Clouds,broken clouds
-2026-12-28 21:38:33.342788,Jammu and Kashmir,Jammu,8.45,85,1021,0.89,14,Clouds,few clouds
-2026-12-28 21:38:34.398552,Jammu and Kashmir,Kathua,9.24,77,1020,1.28,64,Clouds,broken clouds
-2026-12-28 21:38:35.451876,Jammu and Kashmir,Kishtwar,1.22,97,1021,1.88,100,Snow,light snow
-2026-12-28 21:38:36.498165,Jammu and Kashmir,Kulgam,-4.81,89,1029,2.79,40,Clouds,scattered clouds
-2026-12-28 21:38:37.552749,Jammu and Kashmir,Kupwara,-4.79,64,1030,2.56,3,Clear,clear sky
-2026-12-28 21:38:38.612362,Jammu and Kashmir,Poonch,3.4,63,1023,3.18,1,Clear,clear sky
-2026-12-28 21:38:39.662705,Jammu and Kashmir,Pulwama,-2.58,91,1027,2.19,47,Clouds,scattered clouds
-2026-12-28 21:38:40.720057,Jammu and Kashmir,Rajouri,3.34,65,1022,2.04,1,Clear,clear sky
-2026-12-28 21:38:41.774362,Jammu and Kashmir,Ramban,3.84,91,1022,2.6,83,Clouds,broken clouds
-2026-12-28 21:38:42.826565,Jammu and Kashmir,Reasi,7.22,79,1021,2.51,0,Clear,clear sky
-2026-12-28 21:38:43.879300,Jammu and Kashmir,Samba,8.17,82,1021,1.63,39,Clouds,scattered clouds
-2026-12-28 21:38:44.926663,Jammu and Kashmir,Shopian,-5.9,81,1029,3.71,8,Clear,clear sky
-2026-12-28 21:38:45.969114,Jammu and Kashmir,Srinagar,-2.19,91,1027,0.89,63,Clouds,broken clouds
-2026-12-28 21:38:47.022999,Jammu and Kashmir,Udhampur,5.83,88,1021,1.99,51,Clouds,broken clouds
-2026-12-28 21:38:48.063145,Punjab,Amritsar,6.97,100,1021,2.57,0,Fog,fog
-2026-12-28 21:38:49.113855,Punjab,Barnala,6.87,61,1022,3.05,0,Clear,clear sky
-2026-12-28 21:38:50.166476,Punjab,Bathinda,7.66,52,1022,2.62,0,Clear,clear sky
-2026-12-28 21:38:51.221776,Punjab,Faridkot,6.87,53,1022,2.48,0,Clear,clear sky
-2026-12-28 21:38:52.267381,Punjab,Fatehgarh Sahib,10.12,67,1020,3.38,58,Clouds,broken clouds
-2026-12-28 21:38:53.316887,Punjab,Fazilka,7.76,40,1022,1.68,0,Clear,clear sky
-2026-12-28 21:38:54.375535,Punjab,Ferozepur,7.09,54,1022,2.09,0,Clear,clear sky
-2026-12-28 21:38:55.427073,Punjab,Gurdaspur,7.26,73,1021,2.04,4,Clear,clear sky
-2026-12-28 21:38:56.477524,Punjab,Hoshiarpur,7.81,69,1021,2.96,33,Clouds,scattered clouds
-2026-12-28 21:38:57.518951,Punjab,Jalandhar,7.14,68,1021,2.31,0,Clear,clear sky
-2026-12-28 21:38:58.559662,Punjab,Kapurthala,7.09,70,1021,2.15,1,Clear,clear sky
-2026-12-28 21:38:59.616523,Punjab,Ludhiana,6.49,69,1021,3.12,0,Clear,clear sky
-2026-12-28 21:39:00.666626,Punjab,Malerkotla,6.7,65,1021,3.33,1,Clear,clear sky
-2026-12-28 21:39:01.717138,Punjab,Mansa,7.62,55,1022,3.15,0,Clear,clear sky
-2026-12-28 21:39:02.787633,Punjab,Moga,6.72,62,1022,2.6,0,Clear,clear sky
-2026-12-28 21:39:03.832126,Punjab,Muktsar,6.93,49,1022,2.52,0,Clear,clear sky
-2026-12-28 21:39:04.883827,Punjab,Pathankot,8.82,75,1021,1.18,63,Clouds,broken clouds
-2026-12-28 21:39:05.924111,Punjab,Patiala,9.51,64,1020,3.76,39,Clouds,scattered clouds
-2026-12-28 21:39:07.027625,Punjab,Rupnagar,10.35,77,1020,2.3,93,Clouds,overcast clouds
-2026-12-28 21:39:08.067029,Punjab,Sangrur,6.71,61,1021,3.34,0,Clear,clear sky
-2026-12-28 21:39:09.138643,Punjab,SAS Nagar,10.12,83,1020,3.48,100,Clouds,overcast clouds
-2026-12-28 21:39:10.181446,Punjab,Sri Muktsar Sahib,6.93,49,1022,2.52,0,Clear,clear sky
-2026-12-28 21:39:11.230941,Punjab,Tarn Taran,7.0,74,1021,2.34,0,Clear,clear sky
-2026-12-28 21:39:12.298099,Haryana,Ambala,10.47,70,1020,3.58,97,Clouds,overcast clouds
-2026-12-28 21:39:13.351778,Haryana,Bhiwani,9.05,45,1021,3.49,0,Clear,clear sky
-2026-12-28 21:39:14.407114,Haryana,Charkhi Dadri,10.33,45,1021,3.32,23,Clouds,few clouds
-2026-12-28 21:39:15.455068,Haryana,Faridabad,14.06,56,1019,3.94,73,Clouds,broken clouds
-2026-12-28 21:39:16.512487,Haryana,Fatehabad,8.0,51,1021,3.39,0,Clear,clear sky
-2026-12-28 21:39:17.562818,Haryana,Gurugram,13.01,71,1019,4.63,20,Haze,haze
-2026-12-28 21:39:18.634567,Haryana,Hisar,8.5,47,1021,3.41,0,Clear,clear sky
-2026-12-28 21:39:19.702074,Haryana,Jhajjar,12.75,50,1020,3.7,96,Clouds,overcast clouds
-2026-12-28 21:39:20.753040,Haryana,Jind,8.98,49,1021,3.43,28,Clouds,scattered clouds
-2026-12-28 21:39:21.801413,Haryana,Kaithal,8.58,56,1021,2.6,42,Clouds,scattered clouds
-2026-12-28 21:39:22.858897,Haryana,Karnal,12.15,58,1020,3.45,99,Clouds,overcast clouds
-2026-12-28 21:39:23.908204,Haryana,Kurukshetra,12.25,61,1020,3.25,100,Clouds,overcast clouds
-2026-12-28 21:39:24.956077,Haryana,Mahendragarh,8.99,46,1021,3.26,20,Clouds,few clouds
-2026-12-28 21:39:26.005902,Haryana,Nuh,12.99,47,1019,3.94,91,Clouds,overcast clouds
-2026-12-28 21:39:27.060379,Haryana,Palwal,13.09,54,1019,3.8,81,Clouds,broken clouds
-2026-12-28 21:39:28.112804,Haryana,Panchkula,9.94,89,1020,2.43,94,Rain,light rain
-2026-12-28 21:39:29.160943,Haryana,Panipat,11.59,54,1020,3.74,89,Clouds,overcast clouds
-2026-12-28 21:39:30.200700,Haryana,Rewari,12.49,44,1020,3.8,100,Clouds,overcast clouds
-2026-12-28 21:39:31.249298,Haryana,Rohtak,12.42,47,1020,3.86,94,Clouds,overcast clouds
-2026-12-28 21:39:32.297008,Haryana,Sirsa,8.06,50,1022,3.13,0,Clear,clear sky
-2026-12-28 21:39:33.349928,Haryana,Sonipat,12.8,54,1020,3.0,78,Clouds,broken clouds
-2026-12-28 21:39:34.400634,Haryana,Yamunanagar,10.33,87,1020,2.37,48,Rain,light rain
-2026-12-28 21:39:35.454552,Uttar Pradesh,Agra,15.92,75,1018,3.85,100,Clouds,overcast clouds
-2026-12-28 21:39:36.506832,Uttar Pradesh,Aligarh,14.52,70,1018,3.88,63,Clouds,broken clouds
-2026-12-28 21:39:37.556474,Uttar Pradesh,Ambedkar Nagar,17.63,68,1017,1.03,18,Clouds,few clouds
-2026-12-28 21:39:38.611903,Uttar Pradesh,Amethi,17.54,64,1017,1.55,6,Clear,clear sky
-2026-12-28 21:39:39.664182,Uttar Pradesh,Amroha,13.68,79,1019,3.21,94,Clouds,overcast clouds
-2026-12-28 21:39:40.716529,Uttar Pradesh,Auraiya,16.27,73,1017,2.19,12,Clouds,few clouds
-2026-12-28 21:39:41.774698,Uttar Pradesh,Ayodhya,18.06,67,1017,0.79,46,Clouds,scattered clouds
-2026-12-28 21:39:42.840363,Uttar Pradesh,Azamgarh,16.89,67,1017,1.13,37,Clouds,scattered clouds
-2026-12-28 21:39:43.895849,Uttar Pradesh,Baghpat,12.95,59,1020,2.95,61,Clouds,broken clouds
-2026-12-28 21:39:44.964461,Uttar Pradesh,Bahraich,18.38,62,1017,0.29,63,Clouds,broken clouds
-2026-12-28 21:39:46.017163,Uttar Pradesh,Ballia,17.04,64,1016,1.31,47,Clouds,scattered clouds
-2026-12-28 21:39:47.067724,Uttar Pradesh,Balrampur,17.13,68,1017,0.44,52,Clouds,broken clouds
-2026-12-28 21:39:48.122733,Uttar Pradesh,Banda,20.01,52,1016,1.87,100,Clouds,overcast clouds
-2026-12-28 21:39:49.191585,Uttar Pradesh,Barabanki,17.61,67,1017,0.79,71,Clouds,broken clouds
-2026-12-28 21:39:50.249035,Uttar Pradesh,Bareilly,15.66,75,1018,3.21,42,Clouds,scattered clouds
-2026-12-28 21:39:51.314671,Uttar Pradesh,Basti,16.09,75,1017,0.59,23,Clouds,few clouds
-2026-12-28 21:39:52.367917,Uttar Pradesh,Bhadohi,14.95,74,1016,1.44,66,Clouds,broken clouds
-2026-12-28 21:39:53.425188,Uttar Pradesh,Bijnor,12.38,88,1019,2.71,80,Rain,light rain
-2026-12-28 21:39:54.484713,Uttar Pradesh,Budaun,15.66,79,1018,3.2,41,Clouds,scattered clouds
-2026-12-28 21:39:55.533570,Uttar Pradesh,Bulandshahr,12.46,67,1019,4.01,68,Clouds,broken clouds
-2026-12-28 21:39:56.582955,Uttar Pradesh,Chandauli,17.45,69,1016,1.41,66,Clouds,broken clouds
-2026-12-28 21:39:57.638098,Uttar Pradesh,Deoria,15.0,71,1017,0.78,19,Clouds,few clouds
-2026-12-28 21:39:58.701413,Uttar Pradesh,Etah,16.68,75,1018,3.3,71,Clouds,broken clouds
-2026-12-28 21:39:59.751832,Uttar Pradesh,Etawah,17.66,70,1017,2.41,34,Clouds,scattered clouds
-2026-12-28 21:40:00.801538,Uttar Pradesh,Farrukhabad,17.06,70,1017,3.23,46,Clouds,scattered clouds
-2026-12-28 21:40:01.855004,Uttar Pradesh,Fatehpur,19.7,55,1017,1.85,65,Clouds,broken clouds
-2026-12-28 21:40:02.903265,Uttar Pradesh,Gautam Buddha Nagar,14.1,77,1019,1.54,75,Mist,mist
-2026-12-28 21:40:03.943297,Uttar Pradesh,Ghaziabad,13.99,64,1019,3.85,65,Rain,light rain
-2026-12-28 21:40:05.003834,Uttar Pradesh,Ghazipur,18.11,63,1016,1.39,49,Clouds,scattered clouds
-2026-12-28 21:40:06.057302,Uttar Pradesh,Gonda,17.37,67,1017,0.57,30,Clouds,scattered clouds
-2026-12-28 21:40:07.105150,Uttar Pradesh,Gorakhpur,14.49,85,1017,0.46,43,Clouds,scattered clouds
-2026-12-28 21:40:08.151583,Uttar Pradesh,Hamirpur,18.54,61,1016,2.22,53,Clouds,broken clouds
-2026-12-28 21:40:09.207192,Uttar Pradesh,Hardoi,18.62,64,1017,1.91,75,Clouds,broken clouds
-2026-12-28 21:40:10.256018,Uttar Pradesh,Jhansi,14.82,81,1017,2.35,4,Clear,clear sky
-2026-12-28 21:40:11.303889,Uttar Pradesh,Kanpur Nagar,17.57,66,1017,1.23,85,Clouds,overcast clouds
-2026-12-28 21:40:12.352148,Uttar Pradesh,Lakhimpur Kheri,18.24,59,1017,1.07,41,Clouds,scattered clouds
-2026-12-28 21:40:13.393630,Uttar Pradesh,Lucknow,13.05,100,1017,0.0,100,Fog,fog
-2026-12-28 21:40:14.447565,Uttar Pradesh,Mathura,14.68,56,1018,4.29,79,Rain,light rain
-2026-12-28 21:40:15.487448,Uttar Pradesh,Meerut,12.29,76,1019,2.73,55,Rain,light rain
-2026-12-28 21:40:16.538002,Uttar Pradesh,Mirzapur,17.76,68,1016,1.22,88,Clouds,overcast clouds
-2026-12-28 21:40:17.584204,Uttar Pradesh,Moradabad,14.17,85,1018,4.23,72,Clouds,broken clouds
-2026-12-28 21:40:18.641681,Uttar Pradesh,Muzaffarnagar,11.75,82,1019,2.63,76,Rain,light rain
-2026-12-28 21:40:19.738344,Uttar Pradesh,Prayagraj,17.51,59,1016,1.1,14,Clouds,few clouds
-2026-12-28 21:40:20.800729,Uttar Pradesh,Rae Bareli,18.41,61,1017,1.19,72,Clouds,broken clouds
-2026-12-28 21:40:22.200275,Uttar Pradesh,Saharanpur,10.95,90,1020,2.74,59,Rain,light rain
-2026-12-28 21:40:24.348579,Uttar Pradesh,Sitapur,18.76,63,1017,1.74,45,Clouds,scattered clouds
-2026-12-28 21:40:26.017380,Uttar Pradesh,Unnao,16.64,67,1017,1.47,72,Clouds,broken clouds
-2026-12-28 21:40:27.416256,Uttar Pradesh,Varanasi,15.01,100,1016,0.0,20,Mist,mist
-2026-12-28 21:40:29.397006,Madhya Pradesh,Agar Malwa,16.83,62,1016,3.78,25,Clouds,scattered clouds
-2026-12-28 21:40:31.139487,Madhya Pradesh,Alirajpur,18.13,52,1015,1.5,0,Clear,clear sky
-2026-12-28 21:40:32.834491,Madhya Pradesh,Anuppur,16.24,57,1017,1.12,94,Clouds,overcast clouds
-2026-12-28 21:40:33.930282,Madhya Pradesh,Ashoknagar,16.48,68,1016,3.45,51,Clouds,broken clouds
-2026-12-28 21:40:35.651524,Madhya Pradesh,Balaghat,17.25,54,1016,1.64,18,Clouds,few clouds
-2026-12-28 21:40:37.729546,Madhya Pradesh,Barwani,22.28,42,1014,2.46,58,Clouds,broken clouds
-2026-12-28 21:40:39.539844,Madhya Pradesh,Betul,17.64,65,1016,2.0,8,Clear,clear sky
-2026-12-28 21:40:41.548117,Madhya Pradesh,Bhind,16.36,77,1017,2.62,27,Clouds,scattered clouds
-2026-12-28 21:40:42.923353,Madhya Pradesh,Bhopal,15.18,94,1016,0.0,75,Fog,fog
-2026-12-28 21:40:44.153895,Madhya Pradesh,Burhanpur,22.61,52,1014,0.75,60,Clouds,broken clouds
-2026-12-28 21:40:45.474948,Madhya Pradesh,Chhatarpur,16.69,65,1017,2.01,4,Clear,clear sky
-2026-12-28 21:40:46.521145,Madhya Pradesh,Chhindwara,17.11,60,1016,1.04,0,Clear,clear sky
-2026-12-28 21:40:47.569044,Madhya Pradesh,Damoh,17.74,48,1016,1.31,33,Clouds,scattered clouds
-2026-12-28 21:40:48.625077,Madhya Pradesh,Datia,15.58,77,1017,2.67,11,Clouds,few clouds
-2026-12-28 21:40:49.754978,Madhya Pradesh,Dewas,17.33,74,1016,2.66,33,Clouds,scattered clouds
-2026-12-28 21:40:50.806633,Madhya Pradesh,Dhar,17.86,67,1015,2.65,30,Clouds,scattered clouds
-2026-12-28 21:40:51.847141,Madhya Pradesh,Dindori,14.87,62,1017,1.02,67,Clouds,broken clouds
-2026-12-28 21:40:52.897119,Madhya Pradesh,Guna,16.97,65,1017,1.62,67,Clouds,broken clouds
-2026-12-28 21:40:54.008990,Madhya Pradesh,Gwalior,15.87,78,1018,3.15,83,Clouds,broken clouds
-2026-12-28 21:40:55.064669,Madhya Pradesh,Harda,23.91,46,1014,1.15,99,Clouds,overcast clouds
-2026-12-28 21:40:56.107207,Madhya Pradesh,Indore,17.09,94,1016,3.09,100,Fog,fog
-2026-12-28 21:40:57.161983,Madhya Pradesh,Jabalpur,17.31,54,1016,1.73,0,Clear,clear sky
-2026-12-28 21:40:58.332224,Madhya Pradesh,Jhabua,18.3,64,1015,2.13,16,Clouds,few clouds
-2026-12-28 21:40:59.380325,Madhya Pradesh,Katni,16.48,58,1016,1.87,2,Clear,clear sky
-2026-12-28 21:41:00.429016,Madhya Pradesh,Khandwa,22.21,53,1014,3.49,29,Clouds,scattered clouds
-2026-12-28 21:41:01.475722,Madhya Pradesh,Khargone,21.1,49,1014,3.11,34,Clouds,scattered clouds
-2026-12-28 21:41:02.526067,Madhya Pradesh,Mandla,16.01,60,1017,1.01,3,Clear,clear sky
-2026-12-28 21:41:03.578082,Madhya Pradesh,Mandsaur,14.48,73,1017,3.9,10,Clear,clear sky
-2026-12-28 21:41:04.630602,Madhya Pradesh,Morena,16.54,74,1018,2.84,100,Clouds,overcast clouds
-2026-12-28 21:41:05.749558,Madhya Pradesh,Narmadapuram,20.7,56,1015,2.1,34,Clouds,scattered clouds
-2026-12-28 21:41:06.799620,Madhya Pradesh,Narsinghpur,17.74,55,1016,1.54,3,Clear,clear sky
-2026-12-28 21:41:07.854680,Madhya Pradesh,Neemuch,12.25,68,1018,3.61,0,Clear,clear sky
-2026-12-28 21:41:08.913843,Madhya Pradesh,Niwari,15.74,75,1017,2.24,60,Clouds,broken clouds
-2026-12-28 21:41:09.962565,Madhya Pradesh,Panna,19.45,45,1016,1.52,86,Clouds,overcast clouds
-2026-12-28 21:41:11.022295,Madhya Pradesh,Raisen,18.08,63,1016,1.15,54,Clouds,broken clouds
-2026-12-28 21:41:12.075173,Madhya Pradesh,Rajgarh,18.98,61,1016,2.16,74,Clouds,broken clouds
-2026-12-28 21:41:13.125862,Madhya Pradesh,Ratlam,16.53,69,1016,4.55,39,Clouds,scattered clouds
-2026-12-28 21:41:14.172767,Madhya Pradesh,Rewa,17.14,60,1016,0.59,7,Clear,clear sky
-2026-12-28 21:41:15.218226,Madhya Pradesh,Sagar,19.5,45,1016,2.46,98,Clouds,overcast clouds
-2026-12-28 21:41:16.273130,Madhya Pradesh,Satna,16.19,56,1017,0.52,1,Clear,clear sky
-2026-12-28 21:41:17.321691,Madhya Pradesh,Sehore,15.15,71,1016,1.78,24,Clouds,few clouds
-2026-12-28 21:41:18.655183,Madhya Pradesh,Seoni,16.94,59,1016,0.19,0,Clear,clear sky
-2026-12-28 21:41:20.229970,Madhya Pradesh,Shahdol,15.57,59,1017,0.97,31,Clouds,scattered clouds
-2026-12-28 21:41:21.906789,Madhya Pradesh,Shajapur,16.78,71,1016,2.67,37,Clouds,scattered clouds
-2026-12-28 21:41:23.102021,Madhya Pradesh,Sheopur,16.16,54,1017,3.23,80,Clouds,broken clouds
-2026-12-28 21:41:24.248155,Madhya Pradesh,Shivpuri,15.39,69,1017,2.38,72,Clouds,broken clouds
-2026-12-28 21:41:25.644049,Madhya Pradesh,Sidhi,19.31,53,1016,0.91,70,Clouds,broken clouds
-2026-12-28 21:41:27.045789,Madhya Pradesh,Singrauli,15.99,55,1017,0.7,100,Clouds,overcast clouds
-2026-12-28 21:41:28.851874,Madhya Pradesh,Tikamgarh,16.56,68,1017,2.19,24,Clouds,few clouds
-2026-12-28 21:41:31.148095,Madhya Pradesh,Ujjain,17.08,78,1016,3.39,7,Clear,clear sky
-2026-12-28 21:41:32.639128,Madhya Pradesh,Umaria,16.02,54,1016,1.12,2,Clear,clear sky
-2026-12-28 21:41:34.014956,Madhya Pradesh,Vidisha,17.79,62,1016,0.94,25,Clouds,scattered clouds
+2026-12-29 18:58:37.969340,Telangana,Adilabad,22.57,47,1017,1.49,71,Clouds,broken clouds
+2026-12-29 18:58:39.004860,Telangana,Bhadradri Kothagudem,22.02,90,1017,0.83,0,Clear,clear sky
+2026-12-29 18:58:40.032839,Telangana,Hyderabad,22.01,78,1019,2.06,4,Mist,mist
+2026-12-29 18:58:41.080881,Telangana,Jagtial,22.78,56,1017,0.65,6,Clear,clear sky
+2026-12-29 18:58:42.128210,Telangana,Jayashankar Bhupalapally,21.98,54,1017,0.54,0,Clear,clear sky
+2026-12-29 18:58:43.165666,Telangana,Karimnagar,22.55,57,1017,1.23,3,Clear,clear sky
+2026-12-29 18:58:44.207738,Telangana,Khammam,22.29,90,1017,1.17,0,Clear,clear sky
+2026-12-29 18:58:45.242456,Telangana,Mahabubnagar,21.31,71,1018,2.0,0,Clear,clear sky
+2026-12-29 18:58:46.286868,Telangana,Medak,22.06,62,1018,2.75,16,Clouds,few clouds
+2026-12-29 18:58:47.325645,Telangana,Nalgonda,22.67,82,1017,1.45,4,Clear,clear sky
+2026-12-29 18:58:48.377158,Telangana,Nizamabad,22.28,59,1017,2.63,0,Clear,clear sky
+2026-12-29 18:58:49.405761,Telangana,Rangareddy,20.04,83,1019,2.06,1,Mist,mist
+2026-12-29 18:58:50.449448,Telangana,Sangareddy,22.09,66,1018,2.45,5,Clear,clear sky
+2026-12-29 18:58:51.491875,Telangana,Siddipet,21.9,61,1018,1.75,33,Clouds,scattered clouds
+2026-12-29 18:58:52.531775,Telangana,Suryapet,22.57,86,1017,1.56,2,Clear,clear sky
+2026-12-29 18:58:53.570157,Telangana,Vikarabad,21.23,68,1018,3.03,3,Clear,clear sky
+2026-12-29 18:58:54.615399,Telangana,Warangal,21.71,65,1017,2.06,5,Clear,clear sky
+2026-12-29 18:58:55.661117,Telangana,Yadadri Bhuvanagiri,22.22,76,1018,0.84,0,Clear,clear sky
+2026-12-29 18:58:56.700438,Andhra Pradesh,Anantapur,23.55,82,1016,2.55,65,Clouds,broken clouds
+2026-12-29 18:58:57.740702,Andhra Pradesh,Anakapalli,23.97,93,1017,1.54,0,Clear,clear sky
+2026-12-29 18:58:58.769232,Andhra Pradesh,Bapatla,24.08,92,1016,2.16,0,Clear,clear sky
+2026-12-29 18:58:59.811207,Andhra Pradesh,Chittoor,21.81,94,1016,1.17,100,Clouds,overcast clouds
+2026-12-29 18:59:00.932314,Andhra Pradesh,East Godavari,22.15,96,1017,2.44,0,Clear,clear sky
+2026-12-29 18:59:01.968629,Andhra Pradesh,Eluru,23.11,97,1017,2.35,0,Clear,clear sky
+2026-12-29 18:59:03.003625,Andhra Pradesh,Guntur,23.46,95,1016,1.52,0,Clear,clear sky
+2026-12-29 18:59:04.042236,Andhra Pradesh,Kakinada,23.23,92,1017,2.22,0,Clear,clear sky
+2026-12-29 18:59:05.094359,Andhra Pradesh,Krishna,23.9,93,1016,3.2,0,Clear,clear sky
+2026-12-29 18:59:06.136653,Andhra Pradesh,Kurnool,23.49,80,1017,2.29,0,Clear,clear sky
+2026-12-29 18:59:07.174575,Andhra Pradesh,Nandyal,22.23,89,1016,0.94,0,Clear,clear sky
+2026-12-29 18:59:08.214200,Andhra Pradesh,Nellore,24.03,91,1016,1.74,4,Clear,clear sky
+2026-12-29 18:59:09.242908,Andhra Pradesh,NTR,22.95,100,1017,1.03,40,Mist,mist
+2026-12-29 18:59:10.295592,Andhra Pradesh,Prakasam,24.17,91,1016,1.33,0,Clear,clear sky
+2026-12-29 18:59:11.347262,Andhra Pradesh,Srikakulam,22.6,92,1017,1.95,0,Clear,clear sky
+2026-12-29 18:59:12.385349,Andhra Pradesh,Sri Sathya Sai,22.5,86,1017,1.13,1,Clear,clear sky
+2026-12-29 18:59:13.420607,Andhra Pradesh,Tirupati,22.41,96,1016,1.58,100,Clouds,overcast clouds
+2026-12-29 18:59:14.469870,Andhra Pradesh,Visakhapatnam,23.78,100,1017,1.03,40,Mist,mist
+2026-12-29 18:59:15.521183,Andhra Pradesh,Vizianagaram,22.89,94,1017,1.24,0,Clear,clear sky
+2026-12-29 18:59:16.563254,Andhra Pradesh,West Godavari,22.13,97,1016,1.99,1,Clear,clear sky
+2026-12-29 18:59:17.618612,Andhra Pradesh,YSR Kadapa,23.09,92,1016,2.31,20,Clouds,few clouds
+2026-12-29 18:59:18.656276,West Bengal,Alipurduar,15.75,79,1018,0.95,0,Clear,clear sky
+2026-12-29 18:59:19.697183,West Bengal,Bankura,21.22,53,1018,1.94,0,Clear,clear sky
+2026-12-29 18:59:20.748929,West Bengal,Birbhum,20.56,49,1018,2.26,0,Clear,clear sky
+2026-12-29 18:59:21.796136,West Bengal,Cooch Behar,16.55,79,1018,1.18,0,Clear,clear sky
+2026-12-29 18:59:22.842542,West Bengal,Darjeeling,9.71,58,1020,2.46,0,Clear,clear sky
+2026-12-29 18:59:23.877824,West Bengal,Dakshin Dinajpur,19.46,56,1017,1.65,0,Clear,clear sky
+2026-12-29 18:59:24.941962,West Bengal,Hooghly,20.55,90,1017,1.13,0,Clear,clear sky
+2026-12-29 18:59:25.990121,West Bengal,Howrah,23.01,78,1017,0.0,40,Mist,mist
+2026-12-29 18:59:27.034962,West Bengal,Jalpaiguri,16.64,71,1017,1.63,0,Clear,clear sky
+2026-12-29 18:59:28.071840,West Bengal,Jhargram,21.47,50,1018,1.52,0,Clear,clear sky
+2026-12-29 18:59:29.108328,West Bengal,Kalimpong,14.01,74,1020,2.63,0,Clear,clear sky
+2026-12-29 18:59:30.141580,West Bengal,Kolkata,22.96,78,1017,0.0,40,Mist,mist
+2026-12-29 18:59:31.198145,West Bengal,Malda,19.49,56,1018,1.9,0,Clear,clear sky
+2026-12-29 18:59:32.236415,West Bengal,Murshidabad,20.07,53,1018,1.52,0,Clear,clear sky
+2026-12-29 18:59:33.273871,West Bengal,Nadia,20.88,61,1017,1.83,0,Clear,clear sky
+2026-12-29 18:59:34.307897,West Bengal,North 24 Parganas,22.95,78,1017,0.0,40,Mist,mist
+2026-12-29 18:59:35.347524,West Bengal,Paschim Bardhaman,20.81,53,1018,2.7,0,Clear,clear sky
+2026-12-29 18:59:36.385847,West Bengal,Paschim Medinipur,22.02,47,1017,1.46,0,Clear,clear sky
+2026-12-29 18:59:37.428144,West Bengal,Purba Bardhaman,21.01,59,1017,1.07,0,Clear,clear sky
+2026-12-29 18:59:38.472412,West Bengal,Purba Medinipur,22.27,53,1017,0.43,0,Clear,clear sky
+2026-12-29 18:59:39.509267,West Bengal,Purulia,20.49,58,1018,2.32,0,Clear,clear sky
+2026-12-29 18:59:40.549760,West Bengal,South 24 Parganas,22.22,57,1017,0.42,0,Clear,clear sky
+2026-12-29 18:59:41.583198,Delhi,Central Delhi,9.99,87,1024,4.63,0,Mist,mist
+2026-12-29 18:59:42.622908,Delhi,East Delhi,10.06,87,1024,4.63,0,Mist,mist
+2026-12-29 18:59:43.651114,Delhi,New Delhi,9.99,87,1024,4.63,0,Mist,mist
+2026-12-29 18:59:44.689566,Delhi,North Delhi,10.06,76,1025,4.63,0,Mist,mist
+2026-12-29 18:59:45.737725,Delhi,North East Delhi,10.05,87,1024,1.54,0,Mist,mist
+2026-12-29 18:59:46.784674,Delhi,North West Delhi,10.1,76,1025,4.63,0,Mist,mist
+2026-12-29 18:59:47.828095,Delhi,Shahdara,10.03,87,1024,1.54,0,Mist,mist
+2026-12-29 18:59:48.877100,Delhi,South Delhi,9.88,87,1024,4.63,0,Mist,mist
+2026-12-29 18:59:49.921221,Delhi,South East Delhi,9.9,87,1024,4.63,0,Mist,mist
+2026-12-29 18:59:50.964335,Delhi,South West Delhi,10.1,76,1025,4.63,0,Mist,mist
+2026-12-29 18:59:52.019141,Delhi,West Delhi,10.08,76,1025,4.63,0,Mist,mist
+2026-12-29 18:59:53.055071,Jammu and Kashmir,Anantnag,-6.76,83,1043,2.07,53,Clouds,broken clouds
+2026-12-29 18:59:54.099995,Jammu and Kashmir,Bandipora,-5.7,76,1044,5.13,3,Clear,clear sky
+2026-12-29 18:59:55.140834,Jammu and Kashmir,Baramulla,-4.55,90,1040,0.65,34,Clouds,scattered clouds
+2026-12-29 18:59:56.183793,Jammu and Kashmir,Budgam,-4.7,89,1040,0.57,71,Clouds,broken clouds
+2026-12-29 18:59:57.224491,Jammu and Kashmir,Doda,1.4,67,1035,3.45,0,Clear,clear sky
+2026-12-29 18:59:58.266702,Jammu and Kashmir,Ganderbal,-4.5,75,1041,2.77,18,Clouds,few clouds
+2026-12-29 18:59:59.312260,Jammu and Kashmir,Jammu,7.31,66,1027,2.43,0,Clear,clear sky
+2026-12-29 19:00:00.421703,Jammu and Kashmir,Kathua,7.8,53,1026,1.32,0,Clear,clear sky
+2026-12-29 19:00:01.466565,Jammu and Kashmir,Kishtwar,-3.44,61,1039,3.37,0,Clear,clear sky
+2026-12-29 19:00:02.506193,Jammu and Kashmir,Kulgam,-6.59,93,1042,1.75,85,Clouds,overcast clouds
+2026-12-29 19:00:03.548516,Jammu and Kashmir,Kupwara,-7.89,77,1043,2.51,0,Clear,clear sky
+2026-12-29 19:00:04.590786,Jammu and Kashmir,Poonch,3.6,56,1031,4.58,1,Clear,clear sky
+2026-12-29 19:00:05.651627,Jammu and Kashmir,Pulwama,-4.8,89,1040,0.91,50,Clouds,scattered clouds
+2026-12-29 19:00:06.710544,Jammu and Kashmir,Rajouri,3.72,47,1029,3.41,2,Clear,clear sky
+2026-12-29 19:00:07.755217,Jammu and Kashmir,Ramban,2.92,69,1032,4.33,0,Clear,clear sky
+2026-12-29 19:00:08.795623,Jammu and Kashmir,Reasi,6.23,61,1028,4.09,0,Clear,clear sky
+2026-12-29 19:00:09.848299,Jammu and Kashmir,Samba,7.48,62,1027,1.84,0,Clear,clear sky
+2026-12-29 19:00:10.894593,Jammu and Kashmir,Shopian,-6.99,88,1040,3.45,22,Clouds,few clouds
+2026-12-29 19:00:11.956372,Jammu and Kashmir,Srinagar,-4.41,89,1040,1.66,58,Clouds,broken clouds
+2026-12-29 19:00:12.997677,Jammu and Kashmir,Udhampur,4.86,64,1029,4.23,3,Clear,clear sky
+2026-12-29 19:00:14.052464,Punjab,Amritsar,4.97,93,1027,2.06,0,Fog,fog
+2026-12-29 19:00:15.092330,Punjab,Barnala,7.09,54,1026,3.43,0,Clear,clear sky
+2026-12-29 19:00:16.127728,Punjab,Bathinda,7.22,48,1027,3.31,0,Clear,clear sky
+2026-12-29 19:00:17.289849,Punjab,Faridkot,7.14,53,1027,3.08,0,Clear,clear sky
+2026-12-29 19:00:18.328483,Punjab,Fatehgarh Sahib,7.47,53,1025,4.32,0,Clear,clear sky
+2026-12-29 19:00:19.404548,Punjab,Fazilka,8.06,42,1027,2.33,0,Clear,clear sky
+2026-12-29 19:00:20.614333,Punjab,Ferozepur,7.33,58,1027,3.14,0,Clear,clear sky
+2026-12-29 19:00:21.653174,Punjab,Gurdaspur,7.2,64,1026,2.68,0,Clear,clear sky
+2026-12-29 19:00:22.692448,Punjab,Hoshiarpur,7.14,58,1026,3.51,0,Clear,clear sky
+2026-12-29 19:00:23.729416,Punjab,Jalandhar,6.97,61,1026,3.25,0,Clear,clear sky
+2026-12-29 19:00:24.867677,Punjab,Kapurthala,6.83,64,1027,3.2,0,Clear,clear sky
+2026-12-29 19:00:25.945131,Punjab,Ludhiana,6.64,58,1026,3.65,0,Clear,clear sky
+2026-12-29 19:00:27.356736,Punjab,Malerkotla,6.6,56,1026,3.64,0,Clear,clear sky
+2026-12-29 19:00:29.567791,Punjab,Mansa,7.1,50,1026,3.49,0,Clear,clear sky
+2026-12-29 19:00:30.885593,Punjab,Moga,6.87,57,1026,3.4,0,Clear,clear sky
+2026-12-29 19:00:32.554528,Punjab,Muktsar,7.22,49,1027,2.76,0,Clear,clear sky
+2026-12-29 19:00:33.973155,Punjab,Pathankot,7.32,58,1026,1.36,0,Clear,clear sky
+2026-12-29 19:00:35.437198,Punjab,Patiala,7.3,52,1025,4.08,0,Clear,clear sky
+2026-12-29 19:00:38.295140,Punjab,Rupnagar,8.29,64,1025,3.05,0,Clear,clear sky
+2026-12-29 19:00:40.833434,Punjab,Sangrur,6.63,54,1026,3.56,0,Clear,clear sky
+2026-12-29 19:00:42.122062,Punjab,SAS Nagar,8.13,61,1025,4.11,0,Clear,clear sky
+2026-12-29 19:00:43.154064,Punjab,Sri Muktsar Sahib,7.22,49,1027,2.76,0,Clear,clear sky
+2026-12-29 19:00:45.337656,Punjab,Tarn Taran,6.82,71,1027,3.23,0,Clear,clear sky
+2026-12-29 19:00:46.512186,Haryana,Ambala,8.29,50,1025,4.58,0,Clear,clear sky
+2026-12-29 19:00:48.580578,Haryana,Bhiwani,7.34,42,1026,3.31,0,Clear,clear sky
+2026-12-29 19:00:50.412742,Haryana,Charkhi Dadri,6.97,44,1026,2.65,0,Clear,clear sky
+2026-12-29 19:00:51.444272,Haryana,Faridabad,10.06,48,1024,3.58,0,Clear,clear sky
+2026-12-29 19:00:53.461761,Haryana,Fatehabad,7.35,44,1026,3.53,0,Clear,clear sky
+2026-12-29 19:00:54.816692,Haryana,Gurugram,10.01,76,1025,4.63,0,Mist,mist
+2026-12-29 19:00:56.835853,Haryana,Hisar,7.76,41,1026,3.37,0,Clear,clear sky
+2026-12-29 19:00:58.413668,Haryana,Jhajjar,9.33,52,1025,3.09,0,Clear,clear sky
+2026-12-29 19:00:59.955135,Haryana,Jind,6.93,47,1026,3.51,0,Clear,clear sky
+2026-12-29 19:01:02.355100,Haryana,Kaithal,6.96,50,1025,3.75,0,Clear,clear sky
+2026-12-29 19:01:03.448892,Haryana,Karnal,7.76,49,1025,4.08,0,Clear,clear sky
+2026-12-29 19:01:05.770680,Haryana,Kurukshetra,7.83,49,1025,4.03,0,Clear,clear sky
+2026-12-29 19:01:07.201443,Haryana,Mahendragarh,6.11,40,1026,2.13,0,Clear,clear sky
+2026-12-29 19:01:08.285800,Haryana,Nuh,9.32,53,1025,3.22,0,Clear,clear sky
+2026-12-29 19:01:09.861842,Haryana,Palwal,9.85,53,1025,3.55,0,Clear,clear sky
+2026-12-29 19:01:11.056182,Haryana,Panchkula,9.22,64,1024,3.1,0,Clear,clear sky
+2026-12-29 19:01:12.419506,Haryana,Panipat,7.47,51,1025,3.82,0,Clear,clear sky
+2026-12-29 19:01:13.732347,Haryana,Rewari,8.17,50,1026,2.83,0,Clear,clear sky
+2026-12-29 19:01:15.013464,Haryana,Rohtak,8.53,53,1025,3.46,0,Clear,clear sky
+2026-12-29 19:01:16.068214,Haryana,Sirsa,7.6,40,1026,3.47,0,Clear,clear sky
+2026-12-29 19:01:17.110447,Haryana,Sonipat,9.59,57,1025,3.48,0,Clear,clear sky
+2026-12-29 19:01:18.155807,Haryana,Yamunanagar,8.39,56,1024,3.67,0,Clear,clear sky
+2026-12-29 19:01:19.194451,Uttar Pradesh,Agra,8.9,31,1024,3.64,0,Clear,clear sky
+2026-12-29 19:01:20.556741,Uttar Pradesh,Aligarh,8.22,40,1024,3.77,0,Clear,clear sky
+2026-12-29 19:01:22.511258,Uttar Pradesh,Ambedkar Nagar,15.74,78,1020,3.48,0,Clear,clear sky
+2026-12-29 19:01:23.874698,Uttar Pradesh,Amethi,15.77,79,1020,3.19,0,Clear,clear sky
+2026-12-29 19:01:25.744419,Uttar Pradesh,Amroha,9.43,46,1023,3.74,0,Clear,clear sky
+2026-12-29 19:01:27.325065,Uttar Pradesh,Auraiya,12.64,51,1023,3.49,0,Clear,clear sky
+2026-12-29 19:01:28.847553,Uttar Pradesh,Ayodhya,15.65,80,1020,3.56,2,Clear,clear sky
+2026-12-29 19:01:30.862894,Uttar Pradesh,Azamgarh,17.0,76,1020,3.29,50,Clouds,scattered clouds
+2026-12-29 19:01:31.989759,Uttar Pradesh,Baghpat,9.93,58,1025,3.66,0,Clear,clear sky
+2026-12-29 19:01:34.448776,Uttar Pradesh,Bahraich,16.96,77,1020,4.27,100,Clouds,overcast clouds
+2026-12-29 19:01:35.544978,Uttar Pradesh,Ballia,16.62,71,1019,2.96,0,Clear,clear sky
+2026-12-29 19:01:37.542193,Uttar Pradesh,Balrampur,15.27,84,1020,3.84,0,Clear,clear sky
+2026-12-29 19:01:39.274322,Uttar Pradesh,Banda,15.25,83,1022,3.92,32,Clouds,scattered clouds
+2026-12-29 19:01:41.171528,Uttar Pradesh,Barabanki,16.62,71,1019,3.64,60,Clouds,broken clouds
+2026-12-29 19:01:43.508870,Uttar Pradesh,Bareilly,11.79,51,1023,3.64,0,Clear,clear sky
+2026-12-29 19:01:45.708421,Uttar Pradesh,Basti,15.97,77,1019,3.76,0,Clear,clear sky
+2026-12-29 19:01:47.726169,Uttar Pradesh,Bhadohi,16.95,83,1020,2.99,0,Clear,clear sky
+2026-12-29 19:01:49.985181,Uttar Pradesh,Bijnor,9.21,49,1024,3.24,0,Clear,clear sky
+2026-12-29 19:01:51.823258,Uttar Pradesh,Budaun,11.16,39,1023,3.57,0,Clear,clear sky
+2026-12-29 19:01:53.875754,Uttar Pradesh,Bulandshahr,8.86,49,1024,3.8,0,Clear,clear sky
+2026-12-29 19:01:56.113852,Uttar Pradesh,Chandauli,16.19,76,1020,1.96,0,Clear,clear sky
+2026-12-29 19:01:58.035074,Uttar Pradesh,Deoria,16.5,75,1019,3.13,0,Clear,clear sky
+2026-12-29 19:01:59.826774,Uttar Pradesh,Etah,9.56,35,1024,3.84,0,Clear,clear sky
+2026-12-29 19:02:01.620171,Uttar Pradesh,Etawah,11.98,35,1023,3.63,0,Clear,clear sky
+2026-12-29 19:02:04.194075,Uttar Pradesh,Farrukhabad,12.84,48,1023,3.77,0,Clear,clear sky
+2026-12-29 19:02:05.297217,Uttar Pradesh,Fatehpur,15.9,85,1021,4.02,73,Clouds,broken clouds
+2026-12-29 19:02:06.846521,Uttar Pradesh,Gautam Buddha Nagar,10.1,87,1024,1.54,0,Mist,mist
+2026-12-29 19:02:08.100170,Uttar Pradesh,Ghaziabad,9.99,56,1024,3.85,0,Clear,clear sky
+2026-12-29 19:02:09.142569,Uttar Pradesh,Ghazipur,16.5,72,1020,2.53,0,Clear,clear sky
+2026-12-29 19:02:10.182692,Uttar Pradesh,Gonda,16.1,78,1020,3.77,7,Clear,clear sky
+2026-12-29 19:02:11.278426,Uttar Pradesh,Gorakhpur,16.11,77,1019,3.3,6,Clear,clear sky
+2026-12-29 19:02:12.310454,Uttar Pradesh,Hamirpur,14.34,82,1022,3.97,31,Clouds,scattered clouds
+2026-12-29 19:02:13.345057,Uttar Pradesh,Hardoi,13.63,69,1022,3.98,0,Clear,clear sky
+2026-12-29 19:02:14.378698,Uttar Pradesh,Jhansi,12.15,41,1023,3.53,4,Clear,clear sky
+2026-12-29 19:02:15.440658,Uttar Pradesh,Kanpur Nagar,14.3,84,1022,3.54,13,Clouds,few clouds
+2026-12-29 19:02:16.478555,Uttar Pradesh,Lakhimpur Kheri,15.38,86,1021,3.86,0,Clear,clear sky
+2026-12-29 19:02:17.506640,Uttar Pradesh,Lucknow,17.05,94,1020,5.14,40,Fog,fog
+2026-12-29 19:02:18.537825,Uttar Pradesh,Mathura,7.67,36,1025,3.7,2,Clear,clear sky
+2026-12-29 19:02:19.602569,Uttar Pradesh,Meerut,9.59,48,1024,3.79,0,Clear,clear sky
+2026-12-29 19:02:20.725305,Uttar Pradesh,Mirzapur,16.27,77,1020,2.41,1,Clear,clear sky
+2026-12-29 19:02:21.751999,Uttar Pradesh,Moradabad,10.52,42,1023,3.84,0,Clear,clear sky
+2026-12-29 19:02:23.926620,Uttar Pradesh,Muzaffarnagar,8.12,53,1024,3.36,0,Clear,clear sky
+2026-12-29 19:02:24.953634,Uttar Pradesh,Prayagraj,16.73,71,1021,2.91,0,Clear,clear sky
+2026-12-29 19:02:26.342499,Uttar Pradesh,Rae Bareli,15.48,86,1021,3.52,22,Clouds,few clouds
+2026-12-29 19:02:28.054669,Uttar Pradesh,Saharanpur,8.63,55,1024,3.41,0,Clear,clear sky
+2026-12-29 19:02:29.328287,Uttar Pradesh,Sitapur,14.96,84,1021,4.14,0,Clear,clear sky
+2026-12-29 19:02:32.067703,Uttar Pradesh,Unnao,14.79,86,1021,3.71,34,Clouds,scattered clouds
+2026-12-29 19:02:33.456784,Uttar Pradesh,Varanasi,17.01,94,1020,2.06,0,Fog,fog
+2026-12-29 19:02:34.714739,Madhya Pradesh,Agar Malwa,14.1,51,1022,5.6,81,Clouds,broken clouds
+2026-12-29 19:02:37.406591,Madhya Pradesh,Alirajpur,18.74,48,1019,4.76,99,Clouds,overcast clouds
+2026-12-29 19:02:39.025371,Madhya Pradesh,Anuppur,15.63,62,1021,2.7,3,Clear,clear sky
+2026-12-29 19:02:41.492366,Madhya Pradesh,Ashoknagar,11.91,47,1023,4.35,7,Clear,clear sky
+2026-12-29 19:02:44.232250,Madhya Pradesh,Balaghat,18.66,52,1019,2.69,3,Clear,clear sky
+2026-12-29 19:02:45.357289,Madhya Pradesh,Barwani,20.83,50,1019,1.91,97,Clouds,overcast clouds
+2026-12-29 19:02:46.855469,Madhya Pradesh,Betul,19.22,58,1019,2.76,74,Clouds,broken clouds
+2026-12-29 19:02:49.065387,Madhya Pradesh,Bhind,11.31,34,1023,3.74,0,Clear,clear sky
+2026-12-29 19:02:50.102941,Madhya Pradesh,Bhopal,14.18,72,1023,5.14,75,Mist,mist
+2026-12-29 19:02:51.668994,Madhya Pradesh,Burhanpur,22.4,55,1018,5.99,73,Clouds,broken clouds
+2026-12-29 19:02:53.226101,Madhya Pradesh,Chhatarpur,14.04,69,1022,3.7,19,Clouds,few clouds
+2026-12-29 19:02:54.263314,Madhya Pradesh,Chhindwara,17.96,61,1020,4.54,31,Clouds,scattered clouds
+2026-12-29 19:02:55.820982,Madhya Pradesh,Damoh,14.81,77,1022,3.56,0,Clear,clear sky
+2026-12-29 19:02:57.615003,Madhya Pradesh,Datia,11.63,43,1023,3.5,1,Clear,clear sky
+2026-12-29 19:02:58.652324,Madhya Pradesh,Dewas,14.06,65,1022,5.7,100,Clouds,overcast clouds
+2026-12-29 19:02:59.949470,Madhya Pradesh,Dhar,14.48,59,1021,7.64,93,Clouds,overcast clouds
+2026-12-29 19:03:01.367243,Madhya Pradesh,Dindori,14.87,65,1021,2.62,6,Clear,clear sky
+2026-12-29 19:03:02.445219,Madhya Pradesh,Guna,11.87,45,1023,4.74,6,Clear,clear sky
+2026-12-29 19:03:03.913418,Madhya Pradesh,Gwalior,10.09,33,1024,3.48,0,Clear,clear sky
+2026-12-29 19:03:06.621976,Madhya Pradesh,Harda,18.41,63,1020,5.62,18,Clouds,few clouds
+2026-12-29 19:03:07.760272,Madhya Pradesh,Indore,14.09,77,1023,4.12,20,Mist,mist
+2026-12-29 19:03:09.058714,Madhya Pradesh,Jabalpur,15.74,72,1021,3.42,10,Clear,clear sky
+2026-12-29 19:03:10.109938,Madhya Pradesh,Jhabua,17.69,45,1020,6.7,100,Clouds,overcast clouds
+2026-12-29 19:03:11.147065,Madhya Pradesh,Katni,15.21,80,1021,2.97,21,Clouds,few clouds
+2026-12-29 19:03:12.182173,Madhya Pradesh,Khandwa,20.82,58,1019,5.72,33,Clouds,scattered clouds
+2026-12-29 19:03:13.641217,Madhya Pradesh,Khargone,20.47,55,1019,4.66,96,Clouds,overcast clouds
+2026-12-29 19:03:14.680597,Madhya Pradesh,Mandla,17.12,60,1020,1.08,6,Clear,clear sky
+2026-12-29 19:03:15.961370,Madhya Pradesh,Mandsaur,13.57,49,1022,5.84,66,Clouds,broken clouds
+2026-12-29 19:03:17.110444,Madhya Pradesh,Morena,8.63,33,1024,3.32,0,Clear,clear sky
+2026-12-29 19:03:18.148885,Madhya Pradesh,Narmadapuram,15.89,70,1021,3.16,5,Clear,clear sky
+2026-12-29 19:03:19.190365,Madhya Pradesh,Narsinghpur,15.92,77,1021,2.71,45,Clouds,scattered clouds
+2026-12-29 19:03:20.227409,Madhya Pradesh,Neemuch,10.74,45,1023,5.22,3,Clear,clear sky
+2026-12-29 19:03:21.398605,Madhya Pradesh,Niwari,12.52,43,1023,3.47,0,Clear,clear sky
+2026-12-29 19:03:22.433236,Madhya Pradesh,Panna,13.72,87,1022,2.23,7,Clear,clear sky
+2026-12-29 19:03:23.485476,Madhya Pradesh,Raisen,13.53,68,1022,4.06,6,Clear,clear sky
+2026-12-29 19:03:24.524720,Madhya Pradesh,Rajgarh,14.47,53,1022,4.54,54,Clouds,broken clouds
+2026-12-29 19:03:25.568108,Madhya Pradesh,Ratlam,14.86,48,1021,7.5,98,Clouds,overcast clouds
+2026-12-29 19:03:26.604331,Madhya Pradesh,Rewa,15.66,68,1021,2.76,5,Clear,clear sky
+2026-12-29 19:03:27.638553,Madhya Pradesh,Sagar,13.73,71,1022,3.77,47,Clouds,scattered clouds
+2026-12-29 19:03:28.677401,Madhya Pradesh,Satna,14.92,85,1022,2.76,7,Clear,clear sky
+2026-12-29 19:03:29.734141,Madhya Pradesh,Sehore,14.15,67,1022,5.08,83,Clouds,broken clouds
+2026-12-29 19:03:30.777149,Madhya Pradesh,Seoni,18.0,59,1020,5.62,42,Clouds,scattered clouds
+2026-12-29 19:03:31.860494,Madhya Pradesh,Shahdol,14.32,73,1021,2.24,4,Clear,clear sky
+2026-12-29 19:03:32.901603,Madhya Pradesh,Shajapur,15.17,55,1022,5.16,100,Clouds,overcast clouds
+2026-12-29 19:03:33.944181,Madhya Pradesh,Sheopur,10.43,33,1024,3.96,0,Clear,clear sky
+2026-12-29 19:03:34.983860,Madhya Pradesh,Shivpuri,11.04,35,1024,3.57,13,Clouds,few clouds
+2026-12-29 19:03:36.026792,Madhya Pradesh,Sidhi,16.54,65,1021,1.22,0,Clear,clear sky
+2026-12-29 19:03:37.063871,Madhya Pradesh,Singrauli,15.94,64,1021,1.7,0,Clear,clear sky
+2026-12-29 19:03:38.106105,Madhya Pradesh,Tikamgarh,12.87,54,1023,3.54,0,Clear,clear sky
+2026-12-29 19:03:39.144926,Madhya Pradesh,Ujjain,14.38,59,1022,5.59,100,Clouds,overcast clouds
+2026-12-29 19:03:40.183158,Madhya Pradesh,Umaria,14.86,70,1021,1.65,54,Clouds,broken clouds
+2026-12-29 19:03:41.222490,Madhya Pradesh,Vidisha,13.57,66,1022,4.88,11,Clouds,few clouds
